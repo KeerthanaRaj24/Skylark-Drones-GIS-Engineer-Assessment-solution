@@ -1,0 +1,41 @@
+{
+  "city": "Bengaluru, India",
+  "total_population": 12368463,
+  "baseline_covered_pop": 10427694,
+  "baseline_coverage_pct": 84.31,
+  "after_covered_pop": 10689072,
+  "after_coverage_pct": 86.42,
+  "n_existing_facilities": 968,
+  "n_proposed_facilities": 3,
+  "facility_placements": [
+    {
+      "round": 1,
+      "node": 2248521370,
+      "lon": 77.55889,
+      "lat": 12.8666727,
+      "marginal_gain_pop": 90693,
+      "cumulative_covered_pop": 10518387,
+      "cumulative_coverage_pct": 85.04
+    },
+    {
+      "round": 2,
+      "node": 10039202401,
+      "lon": 77.4814493,
+      "lat": 13.0087146,
+      "marginal_gain_pop": 90556,
+      "cumulative_covered_pop": 10608943,
+      "cumulative_coverage_pct": 85.77
+    },
+    {
+      "round": 3,
+      "node": 2668105143,
+      "lon": 77.5754892,
+      "lat": 12.8663733,
+      "marginal_gain_pop": 80128,
+      "cumulative_covered_pop": 10689072,
+      "cumulative_coverage_pct": 86.42
+    }
+  ],
+  "good_access_threshold_min": 5,
+  "speed_assumption_kmh": 18
+}

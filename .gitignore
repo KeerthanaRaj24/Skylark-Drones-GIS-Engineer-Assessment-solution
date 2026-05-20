@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# Large raw data — re-downloaded automatically by Step 1
+data/raw/bengaluru_network.graphml
+
+# OSMnx / requests cache
+cache/
+
+# Logs
+pipeline.log
+
+# OS
+.DS_Store
+Thumbs.db

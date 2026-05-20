@@ -1,0 +1,20 @@
+# Python 3.10–3.13 compatible
+osmnx>=2.0.0
+networkx>=3.2
+geopandas>=0.14.0
+pyogrio>=0.7.0          # modern GeoPandas I/O backend (replaces fiona)
+pandas>=2.0.0
+numpy>=1.26.0
+shapely>=2.0.0
+rasterio>=1.3.0
+requests>=2.31.0
+h3>=4.0.0               # h3 v4 required for Python 3.12/3.13
+folium>=0.15.0
+streamlit>=1.28.0
+streamlit-folium>=0.18.0
+plotly>=5.17.0
+matplotlib>=3.7.0
+scipy>=1.11.0
+tqdm>=4.66.0
+pyproj>=3.6.0
+branca>=0.7.0
